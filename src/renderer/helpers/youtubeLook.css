@@ -1,0 +1,15 @@
+/* Makes the phone layout feel closer to YouTube: a plain bottom bar and feed
+   cards without the recommendation reason and feedback row. */
+@media only screen and (width <= 680px) {
+  .recommendationDetails {
+    display: none !important;
+  }
+
+  .sideNav .mobileNavItem::before {
+    display: none !important;
+  }
+
+  .sideNav .mobileNavItem.router-link-active {
+    color: var(--primary-text-color) !important;
+  }
+}

@@ -1,4 +1,7 @@
 import { observeIosReduceTransparency } from './androidUi'
+// Fork additions, loaded here so main.js stays untouched.
+import './sectionSwipe'
+import './youtubeLook.css'
 
 /** @param {boolean} reduce */
 function applyReducedTransparency(reduce) {
